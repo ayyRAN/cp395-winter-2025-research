@@ -8,7 +8,7 @@ This repo contains findings for AI-driven optimizations in cloud computing.
 
 
 
-\## Repository Structure
+## Repository Structure
 
 
 
